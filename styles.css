@@ -1,2 +1,41 @@
-
 /* Your CSS Code here. */
+
+table {
+	border-collapse: collapse;
+	width: 600px;
+	font-family: Calibri, sans-serif;
+}
+
+th, 
+td {
+	border: 1px solid #000000;
+	padding: 4px 8px;
+}
+
+
+thead tr {
+	text-align: left;
+	background-color: #c0504d;
+  color: #ffffff;
+}
+
+tbody tr:nth-child(1) {
+  background-color: #da9694;
+  color: #ffffff;
+}
+
+
+tbody tr:nth-child(2) {
+ background-color: #f2dcdb;
+  color: #000000;
+}
+
+tbody tr:nth-child(3) {
+  background-color: #d9d9d9;
+  color: #000000;
+}
+
+tbody td:not(:first-child) {
+  text-align: right;
+}
+
